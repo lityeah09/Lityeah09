@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+bienvenidos a mi experimento en diseño y moldeado de software, donde cada programación es un mundo! 
+
 <!--
 **lityeah09/Lityeah09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
